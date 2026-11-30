@@ -2444,3 +2444,58 @@ No non-US option in results: ROM/d23-r02
 - PAR d23-r03: $2327 · Delta · via nonstop
 No non-US option in results: ROM/d23-r02
 
+## 2026-11-30
+### Deals (30%+ below baseline)
+- none
+### New lows
+- none
+### Today's cheapest (no US connections)
+- CUN d23-r01: $732 · Flair Airlines · via nonstop
+- PUJ d24-r02: $766 · Flair Airlines · via nonstop
+- PUJ d24-r01: $768 · Air Canada · via nonstop
+- CUN d24-r01: $791 · Flair Airlines · via nonstop
+- PUJ d23-r02: $824 · Flair Airlines · via nonstop
+- MEX d24-r01: $847 · Flair Airlines · via nonstop
+- PUJ d24-r03: $861 · Air Canada · via nonstop
+- MBJ d24-r01: $897 · Flair Airlines · via nonstop
+- MBJ d24-r03: $897 · Flair Airlines · via nonstop
+- CUN d23-r03: $943 · Flair Airlines · via nonstop
+- PUJ d23-r01: $950 · Air Canada · via nonstop
+- PUJ d23-r03: $962 · Flair Airlines · via nonstop
+- MEX d24-r03: $963 · Flair Airlines · via nonstop
+- MBJ d24-r02: $971 · Flair Airlines · via nonstop
+- MBJ d23-r01: $999 · Flair Airlines · via nonstop
+- MBJ d23-r03: $999 · Flair Airlines · via nonstop
+- CUN d24-r03: $1001 · Flair Airlines · via nonstop
+- CUN d23-r02: $1049 · Flair Airlines · via nonstop
+- MBJ d23-r02: $1073 · Flair Airlines · via nonstop
+- CUN d24-r02: $1107 · Flair Airlines · via nonstop
+- MEX d23-r01: $1215 · Air Canada · via nonstop
+- MEX d24-r02: $1275 · Air Canada · via nonstop
+- LON d24-r01: $1301 · Porter Airlines · via nonstop
+- LON d23-r01: $1349 · Air Transat · via nonstop
+- MEX d23-r02: $1475 · Air Canada · via nonstop
+- LON d24-r03: $1488 · Air Transat · via nonstop
+- LON d23-r03: $1499 · Air Transat · via nonstop
+- AMS d23-r01: $1556 · KLM · via nonstop
+- PAR d23-r01: $1645 · Lufthansa · via nonstop
+- PAR d23-r02: $1715 · Air France · via nonstop
+- MEX d23-r03: $1739 · Air Canada · via nonstop
+- TLS d23-r01: $1751 · Air France · via CDG AMS
+- AMS d23-r03: $1790 · KLM · via nonstop
+- DUB d23-r01: $1801 · Air Canada · via nonstop
+- LON d24-r02: $1813 · Air Transat · via nonstop
+- LON d23-r02: $1823 · Air Transat · via nonstop
+- LIS d23-r03: $1869 · TAP Portugal · via nonstop
+- TLS d23-r03: $1883 · Air France · via CDG CDG
+- AMS d23-r02: $1967 · Air Canada · via nonstop
+- PAR d23-r03: $1970 · Air France · via nonstop
+- ROM d23-r01: $1997 · Air Canada · via YUL FRA
+- TLS d23-r02: $2140 · Air France · via CDG CDG
+- LIS d23-r01: $2224 · TAP Portugal · via nonstop
+- LIS d23-r02: $2224 · TAP Portugal · via nonstop
+- ROM d23-r03: $2242 · Air Canada · via MUC FRA
+- DUB d23-r02: $2325 · Aer Lingus · via nonstop
+- DUB d23-r03: $2714 · Lufthansa · via nonstop
+- ROM d23-r02: $2800 · Air Canada · via MUC
+
