@@ -1,0 +1,44 @@
+{
+  "drop_threshold": 0.4,
+  "min_star_rating": 4.5,
+  "baseline_window_days": 30,
+  "min_history": 3,
+  "realert_step": 0.05,
+  "adults": 2,
+  "stay_nights": 1,
+  "checkin_weekdays": [
+    "Friday"
+  ],
+  "weeks_ahead": 6,
+  "extra_checkin_dates": [],
+  "destinations": [
+    {
+      "name": "Toronto, Ontario, Canada",
+      "province": "ON"
+    },
+    {
+      "name": "Ottawa, Ontario, Canada",
+      "province": "ON"
+    },
+    {
+      "name": "Niagara-on-the-Lake, Ontario, Canada",
+      "province": "ON"
+    },
+    {
+      "name": "Muskoka, Ontario, Canada",
+      "province": "ON"
+    },
+    {
+      "name": "Montreal, Quebec, Canada",
+      "province": "QC"
+    },
+    {
+      "name": "Quebec City, Quebec, Canada",
+      "province": "QC"
+    },
+    {
+      "name": "Mont-Tremblant, Quebec, Canada",
+      "province": "QC"
+    }
+  ]
+}

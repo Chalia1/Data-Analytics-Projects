@@ -1,0 +1,134 @@
+{
+ "observed_at": "2026-12-05T22:05:00+00:00",
+ "results": [
+  {
+   "destination": "Toronto, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "21270",
+      "hotel_name": "Park Hyatt Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 400,
+      "total_price": 479,
+      "total_strikeout_price": 564,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h21270.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "1688828",
+      "hotel_name": "The Hazelton Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 474,
+      "total_price": 598,
+      "total_strikeout_price": 872,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h1688828.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "17289",
+      "hotel_name": "Fairmont Royal York",
+      "star_rating": "5.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 220,
+      "total_price": 264,
+      "total_strikeout_price": null,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h17289.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "13735",
+      "hotel_name": "Kimpton Saint George by IHG",
+      "star_rating": "4.5",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 139,
+      "total_price": 167,
+      "total_strikeout_price": null,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h13735.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "25713",
+      "hotel_name": "The Omni King Edward Hotel",
+      "star_rating": "4.5",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 202,
+      "total_price": 243,
+      "total_strikeout_price": 285,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h25713.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "108741852",
+      "hotel_name": "Nobu Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 553,
+      "total_price": 663,
+      "total_strikeout_price": 752,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h108741852.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "4978",
+      "hotel_name": "InterContinental Toronto Centre by IHG",
+      "star_rating": "4.5",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 171,
+      "total_price": 225,
+      "total_strikeout_price": null,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h4978.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "19822661",
+      "hotel_name": "Hotel X Toronto, a Destination by Hyatt Hotel",
+      "star_rating": "4.5",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 300,
+      "total_price": 360,
+      "total_strikeout_price": 423,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h19822661.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     },
+     {
+      "hotel_id": "67589134",
+      "hotel_name": "The Sutton Place Hotel Toronto",
+      "star_rating": "4.5",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 235,
+      "total_price": 283,
+      "total_strikeout_price": 353,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD",
+      "url": "https://www.expedia.com/.h67589134.Hotel-Information?chkin=2027-01-15&chkout=2027-01-16&rm1=a2"
+     }
+    ]
+   }
+  }
+ ]
+}
