@@ -51,8 +51,8 @@ Each hotel entry in `response.data` needs only `hotel_id`, `hotel_name`, `star_r
 
 ## Schedule
 A scheduled Claude task, "Ontario/Quebec luxury hotel price check", runs every day at
-7:52 a.m. Toronto time, the same minute as the YYZ fare check. It runs in its own session,
-so a failure in one doesn't stop the other. It runs the plan, then does the Expedia searches,
+7:52 a.m. Toronto time, the same minute as the YYZ fare check. It runs in its own Claude
+conversation (separate from the flight one, so a failure in one doesn't stop the other). It runs the plan, then does the Expedia searches,
 then ingests and checks. It commits `data/` and `alerts/` to this branch and sends a push
 notification only when there are new 40%+ drops.
 
