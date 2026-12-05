@@ -45,6 +45,17 @@ Snapshot format (one file per run, in `data/snapshots/`):
  "results": [{"destination": "Toronto, Ontario, Canada", "response": { ...raw Expedia search_hotels JSON... }}]}
 ```
 
+Each hotel entry in `response.data` needs only `hotel_id`, `hotel_name`, `star_rating`,
+`guest_rating`, `avg_nightly_rate_with_fees`, `total_price`, `total_strikeout_price`,
+`checkin_date`, `checkout_date`, `currency`. `url` is optional; a booking link is built from `hotel_id`.
+
+## Schedule
+A scheduled Claude task, "Ontario/Quebec luxury hotel price check", runs every day at
+7:52 a.m. Toronto time, the same minute as the YYZ fare check. It runs in its own session,
+so a failure in one doesn't stop the other. It runs the plan, then does the Expedia searches,
+then ingests and checks. It commits `data/` and `alerts/` to this branch and sends a push
+notification only when there are new 40%+ drops.
+
 Settings live in `config.json`: threshold, star floor, destinations, weekdays, how far ahead to look, and how much further a stay must fall before it alerts again (`realert_step`, 5 points).
 
 ## Limitations

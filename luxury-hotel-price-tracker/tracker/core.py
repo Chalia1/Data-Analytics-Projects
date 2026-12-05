@@ -150,7 +150,9 @@ def parse_expedia(payload: dict, destination: str, min_star: float) -> list[dict
             "total_price": h.get("total_price"),
             "strikeout": h.get("total_strikeout_price"),
             "currency": h.get("currency", "USD"),
-            "url": (h.get("url") or "").split("&mcpRequestId")[0] or None,
+            "url": (h.get("url") or "").split("&mcpRequestId")[0]
+                   or f"https://www.expedia.com/.h{h['hotel_id']}.Hotel-Information"
+                      f"?chkin={h['checkin_date']}&chkout={h['checkout_date']}&rm1=a{adults or 2}",
         })
     return rows
 
