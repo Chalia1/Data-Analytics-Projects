@@ -6,39 +6,14 @@
   "exclude_us": true,
   "search_mode": "nonstop",
   "results_per_search": 1,
-  "windows": [
-    {
-      "name": "d23-r01",
-      "depart": "2026-12-23",
-      "return": "2027-01-01"
-    },
-    {
-      "name": "d23-r02",
-      "depart": "2026-12-23",
-      "return": "2027-01-02"
-    },
-    {
-      "name": "d23-r03",
-      "depart": "2026-12-23",
-      "return": "2027-01-03"
-    },
-    {
-      "name": "d24-r01",
-      "depart": "2026-12-24",
-      "return": "2027-01-01"
-    },
-    {
-      "name": "d24-r02",
-      "depart": "2026-12-24",
-      "return": "2027-01-02"
-    },
-    {
-      "name": "d24-r03",
-      "depart": "2026-12-24",
-      "return": "2027-01-03"
-    }
-  ],
-  "_note": "Xmas getaway: out Dec 23/24, back Jan 1/2/3. Nonstop-only searches (non-US by construction). Baseline = median of our own observed prices per route+window; routes with fewer than min_history_for_baseline observations are calibrating and never alert. A destination with a 'windows' list is searched only on those windows (Europe: Dec 23 departures only, since Dec 24 flights land on Christmas Day). A destination with 'max_stops' (Rome, Toulouse: no nonstop from YYZ) is searched with that many stops and up to 10 results, recording every connection airport in 'via' so the checker can drop US connections.",
+  "schedule": {
+    "min_days_ahead": 90,
+    "max_days_ahead": 180,
+    "step_days": 21,
+    "trip_nights": 7,
+    "depart_weekday": 5
+  },
+  "_note": "Rolling window: every day, search departures 3-6 months out (today+90 to today+180 days), one sample every step_days, each moved forward to the next depart_weekday (0=Mon, 5=Sat), returning after trip_nights. plan_searches.py prints the exact searches for today. Baseline = median of our own observed prices for the same destination and departure month (window = 'YYYY-MM'); fewer than min_history_for_baseline prior observations means calibrating, no alert. Nonstop-only, except destinations with 'max_stops' (Rome, Toulouse), which are searched with that many stops and up to 10 results, recording every connection airport in 'via' so the checker can drop US connections.",
   "destinations": [
     {
       "code": "CUN",
@@ -68,65 +43,35 @@
     {
       "code": "DUB",
       "query": "DUB",
-      "city": "Dublin",
-      "windows": [
-        "d23-r01",
-        "d23-r02",
-        "d23-r03"
-      ]
+      "city": "Dublin"
     },
     {
       "code": "LIS",
       "query": "LIS",
-      "city": "Lisbon",
-      "windows": [
-        "d23-r01",
-        "d23-r02",
-        "d23-r03"
-      ]
+      "city": "Lisbon"
     },
     {
       "code": "PAR",
       "query": "Paris, France",
-      "city": "Paris",
-      "windows": [
-        "d23-r01",
-        "d23-r02",
-        "d23-r03"
-      ]
+      "city": "Paris"
     },
     {
       "code": "ROM",
       "query": "Rome, Italy",
       "city": "Rome",
       "max_stops": 1,
-      "airline_code": "AC",
-      "windows": [
-        "d23-r01",
-        "d23-r02",
-        "d23-r03"
-      ]
+      "airline_code": "AC"
     },
     {
       "code": "TLS",
       "query": "TLS",
       "city": "Toulouse",
-      "max_stops": 1,
-      "windows": [
-        "d23-r01",
-        "d23-r02",
-        "d23-r03"
-      ]
+      "max_stops": 1
     },
     {
       "code": "AMS",
       "query": "AMS",
-      "city": "Amsterdam",
-      "windows": [
-        "d23-r01",
-        "d23-r02",
-        "d23-r03"
-      ]
+      "city": "Amsterdam"
     }
   ]
 }

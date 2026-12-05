@@ -4,14 +4,16 @@ Usage:
     python check_deals.py observations.json
 
 observations.json is a list, one entry per search:
-    {"dest": "LIS", "window": "xmas", "depart": "2026-12-21", "return": "2027-01-04",
+    {"dest": "LIS", "window": "2027-03", "depart": "2027-03-06", "return": "2027-03-13",
      "options": [{"price_usd": 524.0, "airline": "TAP Portugal", "via": ["OPO"]}, ...]}
 
 "via" lists every connection airport across both directions. When exclude_us is set,
 options connecting through a US airport are dropped and the cheapest remaining one
 is logged.
 
-The baseline for a route+window is the median of prior observed prices. Routes
+The baseline for a route+window is the median of prior observed prices. The window
+is the departure month (plan_searches.py sets it), so the rolling dates keep adding
+to the same baselines. Routes
 with fewer than min_history_for_baseline prior observations are still calibrating
 and never alert -- guessed baselines produced mostly false positives.
 """
