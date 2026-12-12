@@ -3252,3 +3252,75 @@ No non-US option in results: PUJ/d24-r03, ROM/d23-r02
 - PAR 2027-03: $1451 · Lufthansa · via nonstop
 - LIS 2027-03: $1588 · Lufthansa · via nonstop
 
+## 2026-12-12
+11/55 route-windows still calibrating (need 7 days of history).
+### Deals (30%+ below baseline)
+- **YYZ→CUN (Cancun) 2027-04 2027-04-24→2027-05-01**: $262 · Flair Airlines · via nonstop, 33% below $391 median of 12 obs
+- **YYZ→CUN (Cancun) 2027-03 2027-03-13→2027-03-20**: $699 · Air Canada · via nonstop, 31% below $1014 median of 9 obs
+### New lows
+- YYZ→DUB (Dublin) 2027-04 2027-04-03→2027-04-10: $582 · Air Canada · via nonstop (previous low $584)
+- YYZ→ROM (Rome) 2027-04 2027-04-03→2027-04-10: $603 · Air Canada · via YUL YUL (previous low $604)
+- YYZ→PAR (Paris) 2027-04 2027-04-24→2027-05-01: $618 · Air Canada · via nonstop (previous low $621)
+- YYZ→LIS (Lisbon) 2027-05 2027-05-15→2027-05-22: $681 · Air Canada · via nonstop (previous low $684)
+- YYZ→PAR (Paris) 2027-05 2027-05-15→2027-05-22: $666 · Air Canada · via nonstop (previous low $668)
+- YYZ→MEX (Mexico City) 2027-06 2027-06-05→2027-06-12: $597 · Aeromexico · via nonstop (previous low $599)
+- YYZ→LIS (Lisbon) 2027-06 2027-06-05→2027-06-12: $689 · Air Canada · via nonstop (previous low $693)
+- YYZ→PAR (Paris) 2027-06 2027-06-05→2027-06-12: $618 · Air Canada · via nonstop (previous low $621)
+- YYZ→ROM (Rome) 2027-06 2027-06-05→2027-06-12: $704 · Air Canada · via YUL ZRH (previous low $707)
+### Today's cheapest (no US connections)
+- CUN 2027-04: $262 · Flair Airlines · via nonstop
+- PUJ 2027-05: $269 · Flair Airlines · via nonstop
+- MBJ 2027-04: $278 · Flair Airlines · via nonstop
+- CUN 2027-05: $286 · Flair Airlines · via nonstop
+- MBJ 2027-04: $286 · Flair Airlines · via nonstop
+- MBJ 2027-05: $294 · Flair Airlines · via nonstop
+- PUJ 2027-04: $303 · Flair Airlines · via nonstop
+- PUJ 2027-04: $311 · Flair Airlines · via nonstop
+- PUJ 2027-06: $384 · Arajet · via nonstop
+- CUN 2027-04: $425 · Air Canada · via nonstop
+- CUN 2027-06: $436 · Air Transat · via nonstop
+- MBJ 2027-06: $488 · WestJet · via nonstop
+- DUB 2027-06: $516 · Air Transat · via nonstop
+- AMS 2027-06: $553 · Air Transat · via nonstop
+- MEX 2027-04: $555 · Aeromexico · via nonstop
+- MEX 2027-05: $555 · Aeromexico · via nonstop
+- MEX 2027-04: $562 · Air Canada · via nonstop
+- LON 2027-04: $572 · Air Transat · via nonstop
+- DUB 2027-04: $582 · Air Canada · via nonstop
+- DUB 2027-05: $587 · WestJet · via nonstop
+- AMS 2027-04: $595 · Delta · via nonstop
+- MEX 2027-06: $597 · Aeromexico · via nonstop
+- LON 2027-04: $600 · Air Transat · via nonstop
+- ROM 2027-04: $603 · Air Canada · via YUL YUL
+- LON 2027-06: $617 · Air Transat · via nonstop
+- ROM 2027-04: $618 · Air Canada · via YUL YUL
+- PAR 2027-04: $618 · Air Canada · via nonstop
+- PAR 2027-06: $618 · Air Canada · via nonstop
+- TLS 2027-04: $627 · Air Canada · via YUL MUC
+- LON 2027-05: $631 · Air Transat · via nonstop
+- TLS 2027-05: $634 · Air Transat · via YUL YUL
+- TLS 2027-06: $634 · Air Transat · via YUL YUL
+- DUB 2027-04: $638 · Aer Lingus · via nonstop
+- TLS 2027-04: $643 · Air Canada · via YUL YUL
+- PAR 2027-04: $646 · Air Canada · via nonstop
+- LIS 2027-04: $651 · Air Canada · via nonstop
+- PAR 2027-05: $666 · Air Canada · via nonstop
+- LIS 2027-04: $667 · Air Canada · via nonstop
+- LIS 2027-05: $681 · Air Canada · via nonstop
+- LIS 2027-06: $689 · Air Canada · via nonstop
+- ROM 2027-05: $690 · Air Canada · via YUL ZRH
+- TLS 2027-03: $695 · Air Canada · via YUL YUL
+- CUN 2027-03: $699 · Air Canada · via nonstop
+- ROM 2027-06: $704 · Air Canada · via YUL ZRH
+- MBJ 2027-03: $721 · Flair Airlines · via nonstop
+- AMS 2027-05: $777 · Air Canada · via nonstop
+- PUJ 2027-03: $830 · Flair Airlines · via nonstop
+- AMS 2027-04: $845 · Air Canada · via nonstop
+- LON 2027-03: $1004 · Air Canada · via nonstop
+- MEX 2027-03: $1035 · Air Canada · via nonstop
+- AMS 2027-03: $1138 · Air Canada · via nonstop
+- ROM 2027-03: $1270 · Air Canada · via YUL AMS
+- PAR 2027-03: $1499 · Lufthansa · via nonstop
+- LIS 2027-03: $1580 · Lufthansa · via nonstop
+- DUB 2027-03: $1619 · Lufthansa · via nonstop
+
