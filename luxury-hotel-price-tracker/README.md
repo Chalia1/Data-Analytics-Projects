@@ -56,6 +56,10 @@ conversation (separate from the flight one, so a failure in one doesn't stop the
 then ingests and checks. It commits `data/` and `alerts/` to this branch and sends a push
 notification only when there are new 40%+ drops.
 
+Each search in the plan may also carry `property_types`, `sort_type` and `search_destination`. Pass all of them to Expedia, and use `search_destination` as Expedia's `destination` when it's present. Each snapshot still records the plan's `destination` label, so the price history stays under the same name. These come from per-destination `query` and `search` overrides in `config.json`:
+- **Muskoka** is searched as Minett, Ontario, at 4–5★. A plain "Muskoka" search returns Bracebridge motels; Minett finds JW Marriott The Rosseau.
+- **Mont-Tremblant** is searched for hotels and resorts at 4–5★, sorted most expensive first. That finds Fairmont Tremblant and Hôtel Quintessence.
+
 Settings live in `config.json`: threshold, star floor, destinations, weekdays, how far ahead to look, and how much further a stay must fall before it alerts again (`realert_step`, 5 points).
 
 ## Limitations

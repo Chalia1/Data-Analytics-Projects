@@ -41,6 +41,17 @@ class TrackerTest(unittest.TestCase):
                          ["2026-12-11", "2026-12-18", "2026-12-25", "2027-01-01"])
         self.assertEqual(len(core.plan(CFG, today=date(2026, 12, 5))), 4)
 
+    def test_destination_search_overrides(self):
+        cfg = dict(CFG, destinations=[
+            {"name": "Muskoka", "query": "Minett, Ontario, Canada",
+             "search": {"star_ratings": [4, 5], "property_themes": None, "sort_type": "MOST_EXPENSIVE"}}])
+        e = core.plan(cfg, today=date(2026, 12, 5))[0]
+        self.assertEqual(e["destination"], "Muskoka")
+        self.assertEqual(e["search_destination"], "Minett, Ontario, Canada")
+        self.assertEqual(e["star_ratings"], [4, 5])
+        self.assertEqual(e["sort_type"], "MOST_EXPENSIVE")
+        self.assertNotIn("property_themes", e)
+
     def test_filters_below_luxury_star_rating(self):
         feed(self.conn, [400], star="4.0")
         self.assertEqual(core.summary(self.conn)["n"], 0)

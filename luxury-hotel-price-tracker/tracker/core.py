@@ -110,19 +110,31 @@ def checkin_dates(cfg: dict, today: date | None = None) -> list[date]:
 
 
 def plan(cfg: dict, today: date | None = None) -> list[dict]:
+    """One search per destination x check-in date.
+
+    A destination may override the default search filters via "search", e.g.
+    {"star_ratings": [4, 5], "property_themes": null, "sort_type": "MOST_EXPENSIVE"}.
+    A null value drops that filter. "query" overrides the place searched while
+    "name" stays the label stored with each price (so history is continuous).
+    """
     nights = cfg.get("stay_nights", 1)
-    return [
-        {
-            "destination": dest["name"],
-            "check_in_date": ci.isoformat(),
-            "check_out_date": (ci + timedelta(days=nights)).isoformat(),
-            "adult_count": cfg.get("adults", 2),
-            "star_ratings": [5],
-            "property_themes": ["LUXURY_PROPERTY"],
-        }
-        for dest in cfg["destinations"]
-        for ci in checkin_dates(cfg, today)
-    ]
+    defaults = {"star_ratings": [5], "property_themes": ["LUXURY_PROPERTY"]}
+    out = []
+    for dest in cfg["destinations"]:
+        filters = {**defaults, **dest.get("search", {})}
+        filters = {k: v for k, v in filters.items() if v is not None}
+        for ci in checkin_dates(cfg, today):
+            entry = {
+                "destination": dest["name"],
+                "check_in_date": ci.isoformat(),
+                "check_out_date": (ci + timedelta(days=nights)).isoformat(),
+                "adult_count": cfg.get("adults", 2),
+                **filters,
+            }
+            if dest.get("query"):
+                entry["search_destination"] = dest["query"]
+            out.append(entry)
+    return out
 
 
 # --------------------------------------------------------------------------- ingest

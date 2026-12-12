@@ -26,7 +26,16 @@
     },
     {
       "name": "Muskoka, Ontario, Canada",
-      "province": "ON"
+      "province": "ON",
+      "query": "Minett, Ontario, Canada",
+      "search": {
+        "star_ratings": [
+          4,
+          5
+        ],
+        "property_themes": null
+      },
+      "_note": "Plain \"Muskoka\" returns Bracebridge/Gravenhurst motels; Minett finds JW Marriott The Rosseau."
     },
     {
       "name": "Montreal, Quebec, Canada",
@@ -38,7 +47,20 @@
     },
     {
       "name": "Mont-Tremblant, Quebec, Canada",
-      "province": "QC"
+      "province": "QC",
+      "search": {
+        "star_ratings": [
+          4,
+          5
+        ],
+        "property_themes": null,
+        "property_types": [
+          "HOTEL",
+          "RESORT"
+        ],
+        "sort_type": "MOST_EXPENSIVE"
+      },
+      "_note": "Default search returns 4-star inns outside the resort; this finds Fairmont Tremblant and Quintessence."
     }
   ]
 }
