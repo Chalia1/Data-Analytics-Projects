@@ -34,7 +34,11 @@ don't alert before then.
 - Rome and Toulouse have no nonstop from YYZ, so they are searched with up to 1 stop (10
   results, Rome on Air Canada only) and connections through the US are filtered out.
   Their prices aren't comparable with the nonstop routes.
-- Prices are in USD, per adult, as Expedia returns them.
+- Prices are shown in **CAD**, per adult, round trip. Expedia only returns USD, so
+  `price_history.csv` stays in USD (keeps baselines consistent) and `check_deals.py`
+  converts every price in the report. It uses the Bank of Canada daily rate when
+  bankofcanada.ca is reachable, otherwise `usd_to_cad` in `watchlist.json` (update it if
+  the rate drifts). Reports in `alerts.md` before 2026-12-12 are in USD.
 - Rows with windows like `d23-r01` in `price_history.csv` are from the Dec 23/24 →
   Jan 1–3 Christmas tracker (Oct 19 – Dec 5, 2026). `xmas` rows are from the earlier
   Dec 21–Jan 4 window, and `data/archive_6wk_2026-10-19.csv` holds the 6-week test run.

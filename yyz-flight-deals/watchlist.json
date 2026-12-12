@@ -1,6 +1,9 @@
 {
   "origin": "YYZ",
   "currency": "USD",
+  "display_currency": "CAD",
+  "usd_to_cad": 1.38,
+  "_currency_note": "Expedia returns USD only. price_history.csv stays in USD so baselines are consistent; every report shows CAD. check_deals.py tries the Bank of Canada daily rate (bankofcanada.ca) and falls back to usd_to_cad if that host is unreachable. Update usd_to_cad by hand if it drifts.",
   "deal_threshold": 0.3,
   "min_history_for_baseline": 7,
   "exclude_us": true,

@@ -21,6 +21,7 @@ import csv
 import json
 import statistics
 import sys
+import urllib.request
 from datetime import date
 from pathlib import Path
 
@@ -36,6 +37,19 @@ MSP ORD PHL PHX PIT RDU SAN SEA SFO SLC STL TPA AUS BNA BDL BUF CLE CMH IND JAX 
 MEM MKE MSY OAK PDX RSW SAT SJC SJU SMF ABQ ANC OMA OKC TUL RIC ORF ALB SYR ROC
 PBI SRQ DAL HOU ONT BUR SNA LGB ELP BOI GEG
 """.split())
+
+
+BOC_URL = "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
+
+
+def usd_to_cad_rate(cfg):
+    """Bank of Canada's latest USD->CAD rate, or the fallback in watchlist.json."""
+    try:
+        with urllib.request.urlopen(BOC_URL, timeout=10) as r:
+            obs = json.load(r)["observations"][-1]
+        return float(obs["FXUSDCAD"]["v"]), f"Bank of Canada {obs['d']}"
+    except Exception:
+        return float(cfg["usd_to_cad"]), "fallback rate in watchlist.json"
 
 
 def load_history():
@@ -61,6 +75,11 @@ def main(obs_path):
     min_n = cfg["min_history_for_baseline"]
     history = load_history()
     today = date.today().isoformat()
+    rate, rate_src = usd_to_cad_rate(cfg)
+
+    def cad(usd):
+        return f"CA${float(usd) * rate:,.0f}"
+
     observations = json.loads(Path(obs_path).read_text())
 
     logged, deals, new_lows, no_option, calibrating = [], [], [], [], 0
@@ -79,16 +98,16 @@ def main(obs_path):
 
         prior = prices_for(history, o["dest"], o["window"])
         label = f"YYZ→{o['dest']} ({dest['city']}) {o['window']} {o['depart']}→{o['return']}"
-        detail = f"${best['price_usd']:.0f} · {row['airline']} · via {row['via']}"
+        detail = f"{cad(best['price_usd'])} · {row['airline']} · via {row['via']}"
         if prior and best["price_usd"] < min(prior):
-            new_lows.append(f"- {label}: {detail} (previous low ${min(prior):.0f})")
+            new_lows.append(f"- {label}: {detail} (previous low {cad(min(prior))})")
         if len(prior) < min_n:
             calibrating += 1
             continue
         base = statistics.median(prior)
         drop = 1 - best["price_usd"] / base
         if drop >= threshold:
-            deals.append((drop, f"- **{label}**: {detail}, {drop:.0%} below ${base:.0f} median of {len(prior)} obs"))
+            deals.append((drop, f"- **{label}**: {detail}, {drop:.0%} below {cad(base)} median of {len(prior)} obs"))
 
     # Append after computing baselines so today's prices don't dilute their own comparison.
     new_file = not HISTORY.exists()
@@ -98,7 +117,7 @@ def main(obs_path):
             w.writeheader()
         w.writerows(logged)
 
-    lines = [f"## {today}"]
+    lines = [f"## {today}", f"Prices in CAD per adult, round trip (USD x {rate:.4f}, {rate_src})."]
     if calibrating:
         lines.append(f"{calibrating}/{len(logged)} route-windows still calibrating (need {min_n} days of history).")
     lines.append(f"### Deals ({threshold:.0%}+ below baseline)")
@@ -106,7 +125,7 @@ def main(obs_path):
     lines.append("### New lows")
     lines += new_lows or ["- none"]
     lines.append("### Today's cheapest (no US connections)")
-    lines += [f"- {r['dest']} {r['window']}: ${float(r['price_usd']):.0f} · {r['airline']} · via {r['via']}"
+    lines += [f"- {r['dest']} {r['window']}: {cad(r['price_usd'])} · {r['airline']} · via {r['via']}"
               for r in sorted(logged, key=lambda r: float(r["price_usd"]))]
     if no_option:
         lines.append(f"No non-US option in results: {', '.join(no_option)}")
