@@ -1,0 +1,80 @@
+{
+  "origin": "YYZ",
+  "currency": "USD",
+  "display_currency": "CAD",
+  "usd_to_cad": 1.38,
+  "_currency_note": "Expedia returns USD only. price_history.csv stays in USD so baselines are consistent; every report shows CAD. check_deals.py tries the Bank of Canada daily rate (bankofcanada.ca) and falls back to usd_to_cad if that host is unreachable. Update usd_to_cad by hand if it drifts.",
+  "deal_threshold": 0.3,
+  "min_history_for_baseline": 7,
+  "exclude_us": true,
+  "search_mode": "nonstop",
+  "results_per_search": 1,
+  "schedule": {
+    "min_days_ahead": 90,
+    "max_days_ahead": 180,
+    "step_days": 21,
+    "trip_nights": 7,
+    "depart_weekday": 5
+  },
+  "_note": "Rolling window: every day, search departures 3-6 months out (today+90 to today+180 days), one sample every step_days, each moved forward to the next depart_weekday (0=Mon, 5=Sat), returning after trip_nights. plan_searches.py prints the exact searches for today. Baseline = median of our own observed prices for the same destination and departure month (window = 'YYYY-MM'); fewer than min_history_for_baseline prior observations means calibrating, no alert. Nonstop-only, except destinations with 'max_stops' (Rome, Toulouse), which are searched with that many stops and up to 10 results, recording every connection airport in 'via' so the checker can drop US connections.",
+  "destinations": [
+    {
+      "code": "CUN",
+      "query": "CUN",
+      "city": "Cancun"
+    },
+    {
+      "code": "MEX",
+      "query": "Mexico City, Mexico",
+      "city": "Mexico City"
+    },
+    {
+      "code": "PUJ",
+      "query": "PUJ",
+      "city": "Punta Cana"
+    },
+    {
+      "code": "MBJ",
+      "query": "MBJ",
+      "city": "Montego Bay"
+    },
+    {
+      "code": "LON",
+      "query": "London, United Kingdom",
+      "city": "London"
+    },
+    {
+      "code": "DUB",
+      "query": "DUB",
+      "city": "Dublin"
+    },
+    {
+      "code": "LIS",
+      "query": "LIS",
+      "city": "Lisbon"
+    },
+    {
+      "code": "PAR",
+      "query": "Paris, France",
+      "city": "Paris"
+    },
+    {
+      "code": "ROM",
+      "query": "Rome, Italy",
+      "city": "Rome",
+      "max_stops": 1,
+      "airline_code": "AC"
+    },
+    {
+      "code": "TLS",
+      "query": "TLS",
+      "city": "Toulouse",
+      "max_stops": 1
+    },
+    {
+      "code": "AMS",
+      "query": "AMS",
+      "city": "Amsterdam"
+    }
+  ]
+}
