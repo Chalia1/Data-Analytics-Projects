@@ -4007,3 +4007,79 @@ Prices in CAD per adult, round trip (USD x 1.3800, fallback rate in watchlist.js
 - ROM 2027-06: CA$1,258 · Air Canada · via YUL
 - AMS 2027-04: CA$1,570 · Air Canada · via nonstop
 
+## 2026-12-22
+Prices in CAD per adult, round trip (USD x 1.3800, fallback rate in watchlist.json).
+### Deals (30%+ below baseline)
+- **YYZ→DUB (Dublin) 2027-03 2027-03-27→2027-04-03**: CA$899 · Air Canada · via nonstop, 40% below CA$1,499 median of 19 obs
+- **YYZ→LIS (Lisbon) 2027-04 2027-04-17→2027-04-24**: CA$559 · TAP Air Portugal · via nonstop, 38% below CA$907 median of 24 obs
+- **YYZ→LIS (Lisbon) 2027-03 2027-03-27→2027-04-03**: CA$909 · Air Canada · via nonstop, 38% below CA$1,463 median of 19 obs
+- **YYZ→LIS (Lisbon) 2027-05 2027-05-08→2027-05-15**: CA$644 · TAP Air Portugal · via nonstop, 35% below CA$998 median of 27 obs
+- **YYZ→AMS (Amsterdam) 2027-05 2027-05-29→2027-06-05**: CA$750 · Air Transat · via nonstop, 34% below CA$1,132 median of 27 obs
+### New lows
+- YYZ→LIS (Lisbon) 2027-03 2027-03-27→2027-04-03: CA$909 · Air Canada · via nonstop (previous low CA$1,041)
+- YYZ→LIS (Lisbon) 2027-04 2027-04-17→2027-04-24: CA$559 · TAP Air Portugal · via nonstop (previous low CA$861)
+- YYZ→LON (London) 2027-05 2027-05-08→2027-05-15: CA$836 · Air Transat · via nonstop (previous low CA$839)
+- YYZ→DUB (Dublin) 2027-05 2027-05-08→2027-05-15: CA$639 · Air Transat · via nonstop (previous low CA$641)
+- YYZ→LIS (Lisbon) 2027-05 2027-05-08→2027-05-15: CA$644 · TAP Air Portugal · via nonstop (previous low CA$933)
+- YYZ→TLS (Toulouse) 2027-05 2027-05-08→2027-05-15: CA$805 · Air Transat · via YUL YUL (previous low CA$832)
+- YYZ→LON (London) 2027-05 2027-05-29→2027-06-05: CA$836 · Air Transat · via nonstop (previous low CA$839)
+- YYZ→AMS (Amsterdam) 2027-05 2027-05-29→2027-06-05: CA$750 · Air Transat · via nonstop (previous low CA$754)
+- YYZ→TLS (Toulouse) 2027-05 2027-05-29→2027-06-05: CA$824 · Air Transat · via YUL YUL (previous low CA$832)
+- YYZ→MEX (Mexico City) 2027-06 2027-06-19→2027-06-26: CA$777 · Air Canada · via nonstop (previous low CA$819)
+### Today's cheapest (no US connections)
+- CUN 2027-05: CA$388 · Flair Airlines · via nonstop
+- CUN 2027-05: CA$402 · Flair Airlines · via nonstop
+- MBJ 2027-03: CA$412 · Flair Airlines · via nonstop
+- MBJ 2027-04: CA$412 · Flair Airlines · via nonstop
+- MBJ 2027-05: CA$412 · Flair Airlines · via nonstop
+- MBJ 2027-05: CA$412 · Flair Airlines · via nonstop
+- MBJ 2027-06: CA$426 · Flair Airlines · via nonstop
+- PUJ 2027-05: CA$432 · Flair Airlines · via nonstop
+- PUJ 2027-04: CA$444 · Flair Airlines · via nonstop
+- PUJ 2027-06: CA$446 · Flair Airlines · via nonstop
+- CUN 2027-06: CA$450 · Flair Airlines · via nonstop
+- PUJ 2027-05: CA$475 · Flair Airlines · via nonstop
+- CUN 2027-04: CA$550 · Flair Airlines · via nonstop
+- LIS 2027-04: CA$559 · TAP Air Portugal · via nonstop
+- DUB 2027-05: CA$639 · Air Transat · via nonstop
+- LIS 2027-05: CA$644 · TAP Air Portugal · via nonstop
+- DUB 2027-05: CA$672 · Air Transat · via nonstop
+- PUJ 2027-03: CA$732 · Air Transat · via nonstop
+- DUB 2027-04: CA$736 · Air Canada · via nonstop
+- AMS 2027-05: CA$750 · Air Transat · via nonstop
+- MEX 2027-04: CA$754 · Air Canada · via nonstop
+- MEX 2027-05: CA$754 · Air Canada · via nonstop
+- MEX 2027-05: CA$754 · Air Canada · via nonstop
+- MEX 2027-06: CA$777 · Air Canada · via nonstop
+- TLS 2027-05: CA$805 · Air Transat · via YUL YUL
+- TLS 2027-05: CA$824 · Air Transat · via YUL YUL
+- MEX 2027-03: CA$831 · Aeromexico · via nonstop
+- LON 2027-04: CA$832 · Air Transat · via nonstop
+- LON 2027-05: CA$836 · Air Transat · via nonstop
+- LON 2027-05: CA$836 · Air Transat · via nonstop
+- PAR 2027-04: CA$847 · Air Canada · via nonstop
+- PAR 2027-05: CA$847 · Air Canada · via nonstop
+- PAR 2027-05: CA$847 · Air Canada · via nonstop
+- ROM 2027-04: CA$853 · Air Canada · via YUL YUL
+- LON 2027-06: CA$855 · Air Transat · via nonstop
+- ROM 2027-05: CA$855 · Air Canada · via YUL ZRH
+- TLS 2027-04: CA$878 · Air Canada · via YUL YUL
+- ROM 2027-05: CA$893 · Air Canada · via YUL
+- DUB 2027-03: CA$899 · Air Canada · via nonstop
+- DUB 2027-06: CA$903 · WestJet · via nonstop
+- LIS 2027-03: CA$909 · Air Canada · via nonstop
+- PAR 2027-03: CA$911 · Air Canada · via nonstop
+- CUN 2027-03: CA$911 · WestJet · via nonstop
+- AMS 2027-03: CA$913 · Air Canada · via nonstop
+- LON 2027-03: CA$925 · Air Canada · via nonstop
+- LIS 2027-05: CA$935 · Air Canada · via nonstop
+- AMS 2027-06: CA$938 · Air Transat · via nonstop
+- TLS 2027-03: CA$964 · British Airways · via LHR LHR
+- TLS 2027-06: CA$1,008 · American Airlines · via MAD MAD
+- ROM 2027-03: CA$1,030 · Air Canada · via ZRH
+- PAR 2027-06: CA$1,114 · Air Canada · via nonstop
+- LIS 2027-06: CA$1,137 · TAP Air Portugal · via nonstop
+- AMS 2027-05: CA$1,138 · Air Canada · via nonstop
+- ROM 2027-06: CA$1,259 · Air Canada · via YUL
+- AMS 2027-04: CA$1,567 · Air Canada · via nonstop
+
