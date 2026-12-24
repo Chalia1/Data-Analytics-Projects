@@ -1,0 +1,64 @@
+{
+  "passengers": 1,
+  "cabin": "business",
+  "stale_after_hours": 24,
+  "programs": {
+    "aeroplan": {
+      "label": "Aeroplan"
+    },
+    "qatar": {
+      "label": "Avios via Qatar Privilege Club",
+      "note": "stand-in for BA, which the API does not cover: confirm seat and price on ba.com"
+    }
+  },
+  "watches": [
+    {
+      "id": "outbound",
+      "origin": "SIN",
+      "destination": "LHR",
+      "date": "2030-01-15",
+      "flex_days": 2,
+      "programs": [
+        "aeroplan",
+        "qatar"
+      ]
+    },
+    {
+      "id": "return-through",
+      "origin": "LHR",
+      "destination": "SIN",
+      "date": "2030-01-29",
+      "flights": [
+        "QR0010",
+        "QR0942"
+      ],
+      "programs": [
+        "qatar"
+      ]
+    },
+    {
+      "id": "return-part-1",
+      "origin": "LHR",
+      "destination": "DOH",
+      "date": "2030-01-29",
+      "flights": [
+        "QR0010"
+      ],
+      "programs": [
+        "qatar"
+      ]
+    },
+    {
+      "id": "return-part-2",
+      "origin": "DOH",
+      "destination": "SIN",
+      "date": "2030-01-29",
+      "flights": [
+        "QR0942"
+      ],
+      "programs": [
+        "qatar"
+      ]
+    }
+  ]
+}
