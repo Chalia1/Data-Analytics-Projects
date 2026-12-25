@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# rebuilt from data/snapshots
+luxury-hotel-price-tracker/data/prices.db

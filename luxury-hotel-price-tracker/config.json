@@ -11,6 +11,17 @@
   ],
   "weeks_ahead": 6,
   "extra_checkin_dates": [],
+  "search": {
+    "star_ratings": [
+      4,
+      5
+    ],
+    "property_themes": [
+      "LUXURY_PROPERTY"
+    ],
+    "limit": 20
+  },
+  "_search_note": "These filters are sent word for word. From Dec 22 to 25, 2026 the job stopped sending a free-text note with each search, and '5 stars' then meant exactly 5.0, so 15 hotels rated 4.5 vanished without a warning. [4, 5] asks for them outright. 20 is the most Expedia returns; page 2 held only condo rentals (checked Dec 25).",
   "destinations": [
     {
       "name": "Toronto, Ontario, Canada",
@@ -26,16 +37,7 @@
     },
     {
       "name": "Muskoka, Ontario, Canada",
-      "province": "ON",
-      "query": "Minett, Ontario, Canada",
-      "search": {
-        "star_ratings": [
-          4,
-          5
-        ],
-        "property_themes": null
-      },
-      "_note": "Plain \"Muskoka\" returns Bracebridge/Gravenhurst motels; Minett finds JW Marriott The Rosseau."
+      "province": "ON"
     },
     {
       "name": "Montreal, Quebec, Canada",
@@ -47,20 +49,21 @@
     },
     {
       "name": "Mont-Tremblant, Quebec, Canada",
-      "province": "QC",
-      "search": {
-        "star_ratings": [
-          4,
-          5
-        ],
-        "property_themes": null,
-        "property_types": [
-          "HOTEL",
-          "RESORT"
-        ],
-        "sort_type": "MOST_EXPENSIVE"
-      },
-      "_note": "Default search returns 4-star inns outside the resort; this finds Fairmont Tremblant and Quintessence."
+      "province": "QC"
     }
-  ]
+  ],
+  "min_reviews": 30,
+  "exclude_hotel_ids": {
+    "104893995": "Maison Place Jacques-Cartier (apartments)",
+    "137004899": "Nova The Entertainment District (condos)",
+    "134456749": "The Maison Toronto (condos)",
+    "135182886": "Harbour Skyline (condos)"
+  },
+  "good_price": 0.2,
+  "still_on": 0.25,
+  "usd_to_cad": {
+    "rate": 1.4339,
+    "date": "2026-12-24",
+    "source": "Bank of Canada"
+  }
 }

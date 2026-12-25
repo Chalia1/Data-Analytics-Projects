@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Luxury hotel prices</title>
+<meta name="claude:search" content="A price board for luxury hotels in Ontario and Quebec: the cheapest Friday night per city, tap a price to see every hotel that night with its usual price and price history. White page with a deep claret band. Also: hotel deal tracker, hotel price tracker.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Marcellus&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170a10);--ink:light-dark(#24121a,#f6e9ee);--soft:light-dark(#6d5560,#c3a8b3);--line:light-dark(#e6d9de,#3d2430);--band:light-dark(#5c0f2c,#470b21);--fill:light-dark(#5c0f2c,#f0a9bf);--on:light-dark(#ffffff,#2b0715);--pale:light-dark(#f8eef1,#26121b);--low:light-dark(#00686b,#6fd3d3)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+header,section,footer{padding:28px max(16px,calc(50vw - 480px))}
+header{background:var(--band);color:#fff}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,7vw,46px)}
+h2{font-size:26px}
+header p{margin:12px 0 0;max-width:60ch;color:#f3dce4}
+p{margin:6px 0 0}
+.soft{color:var(--soft);font-size:15px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--low);outline-offset:2px}
+.dates,.city{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:4px}
+.dates{margin-top:18px;color:var(--soft);font-size:13px;text-align:center}
+.city{margin-top:4px}
+.city h3{grid-column:1/-1;font-size:15px;font-weight:600;margin:10px 0 0}
+.city button{min-height:46px;padding:0;border-radius:6px;background:var(--pale);font-size:15px}
+.city button.min{background:var(--fill);color:var(--on);font-weight:700}
+.city button[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--low)}
+.city span{display:grid;place-items:center;color:var(--soft)}
+#list{background:var(--pale)}
+article{border-top:1px solid var(--line);padding:14px 0}
+article:first-of-type{margin-top:14px}
+.top{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+.top b{font-size:17px}
+.top strong{font-size:20px;white-space:nowrap}
+.off{color:var(--low);font-weight:700}
+a{color:inherit;text-underline-offset:3px}
+.act{display:flex;gap:20px;margin-top:2px;font-size:15px}
+.act a,.act button{padding:11px 0;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.later{margin-top:26px}
+svg{display:block;width:100%;height:110px;margin-top:4px}
+svg text{font-size:13px;fill:var(--soft)}
+ul{padding-left:20px;margin:10px 0 0}
+@media(min-width:760px){
+  .dates,.city{grid-template-columns:190px repeat(var(--n),1fr)}
+  .city h3{grid-column:auto;margin:0;align-self:center}
+  .dates::before{content:""}
+}
+</style></head><body>
+<header><h1 id="head"></h1><p id="sub"></p></header>
+<section id="deals"></section>
+<section>
+<h2>Cheapest night by city</h2>
+<p class="soft">Friday check-in, one night for two, taxes and fees included, in Canadian dollars. The filled price is each city’s lowest. Tap any price for every hotel that night.</p>
+<div id="board"></div>
+</section>
+<section id="list" aria-live="polite"></section>
+<footer id="foot"></footer>
+<script>{
+const D = /*DATA*/null;
+const $ = i => document.getElementById(i);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const C = n => 'C$' + n.toLocaleString('en-CA');
+const M = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const day = s => { const p = s.split('-').slice(-2); return M[p[0] - 1] + ' ' + +p[1]; };
+const link = u => /^https:\/\/www\.expedia\.com\//.test(u) ? `<a href="${esc(u)}">Open on Expedia</a>` : '';
+
+const n = D.deals.length, g = D.good.length;
+$('head').textContent = n ? `${n} luxury night${n > 1 ? 's are' : ' is'} ${D.threshold}% off or more` : `No luxury night is ${D.threshold}% off today`;
+$('sub').textContent = `Checked ${day(D.day)}: ${D.hotels} hotels rated 4.5 stars and up, ${D.stays.length} nights priced.`
+  + (g ? ` ${g} ${g > 1 ? 'are' : 'is'} at least 20% under the usual price.` : '');
+
+const card = (d, old) => `<article><div class="top"><b>${esc(d.hotel)}</b><strong>${C(d.price)}</strong></div>
+<p>${esc(d.place)}, ${day(d.night)}. <span class="off">${d.pct}% under</span> its usual ${C(d.usual)}${old ? `. It was ${C(d.was)} when it alerted on ${day(d.since)}` : `, from ${d.checks} earlier checks`}.</p>
+${d.better && !old ? `<p class="soft">Same hotel on ${day(d.better.night)}: ${C(d.better.price)}.</p>` : ''}<div class="act">${link(d.url)}</div></article>`;
+const groups = [[`${D.threshold}% off or more`, D.deals], ['Good prices today', D.good], ['Earlier alerts, still cheap', D.still_on, 1]].filter(x => x[1].length);
+$('deals').innerHTML = groups.map(([t, r, old], i) => `<h2${i ? ' class="later"' : ''}>${t}</h2>${r.map(d => card(d, old)).join('')}`).join('')
+  || '<h2>Nothing is well under its usual price</h2>';
+
+const at = {};
+for (const s of D.stays) (at[s.place + s.night] ??= []).push(s);
+for (const k in at) at[k].sort((a, b) => a.price - b.price);
+const first = D.deals[0] || D.good[0] || D.stays[0];
+let cur = [first.place, first.night];
+
+const board = () => {
+  $('board').style.setProperty('--n', D.nights.length);
+  $('board').innerHTML = `<div class="dates">${D.nights.map(x => `<span>${day(x)}</span>`).join('')}</div>` + D.places.map(p => {
+    const low = D.nights.map(x => at[p + x]?.[0].price), priced = low.filter(Boolean), min = Math.min(...priced), flat = min === Math.max(...priced);
+    return `<div class="city"><h3>${esc(p)}</h3>${D.nights.map((x, i) => low[i]
+      ? `<button data-p="${esc(p)}" data-n="${x}" class="${low[i] === min && !flat ? 'min' : ''}" aria-pressed="${cur[0] === p && cur[1] === x}" aria-label="${esc(p)}, ${day(x)}, from ${C(low[i])}">${low[i].toLocaleString('en-CA')}</button>`
+      : '<span>none</span>').join('')}</div>`;
+  }).join('');
+};
+const verdict = s => s.usual == null ? 'Too new to judge: fewer than 3 earlier checks.'
+  : Math.abs(s.pct) < 3 ? `At its usual ${C(s.usual)}.`
+  : s.pct > 0 ? `<span class="off">${s.pct}% under</span> its usual ${C(s.usual)}.` : `${-s.pct}% over its usual ${C(s.usual)}.`;
+const list = () => {
+  const r = at[cur[0] + cur[1]] || [];
+  $('list').innerHTML = `<h2>${esc(cur[0])}, ${day(cur[1])}</h2><p class="soft">${r.length} hotel${r.length === 1 ? '' : 's, cheapest first'}.</p>` + r.map((s, i) => `<article><div class="top"><b>${esc(s.hotel)}</b><strong>${C(s.price)}</strong></div>
+<p class="soft">${s.stars} stars${s.guests ? `, guests give it ${s.guests}/10` : ''}</p><p>${verdict(s)}</p>
+<div class="act">${link(s.url)}${s.history.length > 2 ? `<button id="h${i}" data-h="${i}" aria-expanded="false">Price history</button>` : ''}</div><div></div></article>`).join('');
+};
+const chart = (box, h) => {
+  const W = box.clientWidth, t = s => { const [m, d] = s.split('-'); return Date.UTC(m < 6 ? 2001 : 2000, m - 1, d); };
+  const v = h.map(p => p[1]), lo = Math.min(...v), hi = Math.max(...v), a = t(h[0][0]), b = t(h.at(-1)[0]);
+  const x = s => 8 + (W - 16) * (t(s) - a) / (b - a || 1), y = c => hi === lo ? 50 : 26 + (1 - (c - lo) / (hi - lo)) * 38;
+  const tag = (i, dy) => { const X = x(h[i][0]); return `<text x="${X}" y="${y(v[i]) + dy}" text-anchor="${X < 60 ? 'start' : X > W - 60 ? 'end' : 'middle'}">${C(v[i])}</text>`; };
+  box.innerHTML = `<svg role="img" aria-label="From ${C(v[0])} on ${day(h[0][0])} to ${C(v.at(-1))} on ${day(h.at(-1)[0])}, lowest ${C(lo)}, highest ${C(hi)}">
+<path fill="none" stroke="var(--fill)" stroke-width="2" stroke-linejoin="round" d="M${h.map(p => x(p[0]) + ' ' + y(p[1])).join('L')}"/>
+${h.map(p => `<circle cx="${x(p[0])}" cy="${y(p[1])}" r="4" fill="var(--fill)" stroke="var(--pale)" stroke-width="1.5"><title>${day(p[0])}: ${C(p[1])}</title></circle>`).join('')}
+${tag(v.indexOf(hi), -10)}${hi > lo ? tag(v.indexOf(lo), 20) : ''}<text x="8" y="107">${day(h[0][0])}</text><text x="${W - 8}" y="107" text-anchor="end">${day(h.at(-1)[0])}</text></svg>`;
+};
+$('board').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  cur = [b.dataset.p, b.dataset.n]; board(); list();
+  $('list').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+};
+$('list').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const box = b.parentNode.nextElementSibling, open = !box.innerHTML;
+  b.setAttribute('aria-expanded', open);
+  if (open) chart(box, at[cur[0] + cur[1]][b.dataset.h].history); else box.innerHTML = '';
+};
+$('foot').innerHTML = (D.warnings.length ? `<h2>Check these</h2><ul>${D.warnings.map(w => `<li>${esc(w)}</li>`).join('')}</ul>` : '')
+  + `<p class="soft">“Usual” is the middle price seen for that same hotel and night over the last 30 days. ${D.calibrating} nights are too new to judge. Expedia quotes US dollars, converted at C$${D.rate.toFixed(4)}, the Bank of Canada rate for ${day(D.rate_day)}, so Expedia’s own Canadian price can differ slightly.</p>`;
+board(); list();
+}</script></body></html>
