@@ -4426,3 +4426,73 @@ Prices in CAD per adult, round trip (USD x 1.3800, fallback rate in watchlist.js
 - AMS 2027-05: CA$1,286 · Air Canada · via nonstop
 - AMS 2027-04: CA$1,558 · Air Canada · via nonstop
 
+## 2026-12-28
+Prices in CAD per adult, round trip (USD x 1.3800, fallback rate in watchlist.json).
+### Deals (30%+ below baseline)
+- none
+### New lows
+- YYZ→LON (London) 2027-04 2027-04-03→2027-04-10: CA$773 · Air Transat · via nonstop (previous low CA$785)
+- YYZ→TLS (Toulouse) 2027-04 2027-04-24→2027-05-01: CA$805 · Air Transat · via YUL YUL (previous low CA$832)
+- YYZ→CUN (Cancun) 2027-06 2027-06-05→2027-06-12: CA$346 · Flair Airlines · via nonstop (previous low CA$348)
+- YYZ→MEX (Mexico City) 2027-06 2027-06-05→2027-06-12: CA$746 · Air Canada · via nonstop (previous low CA$767)
+- YYZ→PUJ (Punta Cana) 2027-06 2027-06-05→2027-06-12: CA$383 · Flair Airlines · via nonstop (previous low CA$397)
+- YYZ→DUB (Dublin) 2027-06 2027-06-05→2027-06-12: CA$708 · WestJet · via nonstop (previous low CA$712)
+- YYZ→TLS (Toulouse) 2027-06 2027-06-05→2027-06-12: CA$805 · Air Transat · via YUL YUL (previous low CA$864)
+- YYZ→AMS (Amsterdam) 2027-06 2027-06-05→2027-06-12: CA$733 · Air Transat · via nonstop (previous low CA$763)
+### Today's cheapest (no US connections)
+- CUN 2027-06: CA$346 · Flair Airlines · via nonstop
+- MBJ 2027-04: CA$380 · Flair Airlines · via nonstop
+- PUJ 2027-06: CA$383 · Flair Airlines · via nonstop
+- MBJ 2027-05: CA$389 · Flair Airlines · via nonstop
+- PUJ 2027-05: CA$393 · Flair Airlines · via nonstop
+- MBJ 2027-04: CA$399 · Flair Airlines · via nonstop
+- MBJ 2027-06: CA$399 · Flair Airlines · via nonstop
+- MBJ 2027-06: CA$399 · Flair Airlines · via nonstop
+- PUJ 2027-06: CA$401 · Flair Airlines · via nonstop
+- PUJ 2027-04: CA$459 · Flair Airlines · via nonstop
+- PUJ 2027-04: CA$471 · Flair Airlines · via nonstop
+- CUN 2027-04: CA$552 · Flair Airlines · via nonstop
+- CUN 2027-04: CA$578 · Air Transat · via nonstop
+- CUN 2027-05: CA$624 · Air Canada · via nonstop
+- CUN 2027-06: CA$624 · Air Canada · via nonstop
+- DUB 2027-04: CA$688 · Air Canada · via nonstop
+- DUB 2027-05: CA$708 · WestJet · via nonstop
+- DUB 2027-06: CA$708 · WestJet · via nonstop
+- AMS 2027-06: CA$733 · Air Transat · via nonstop
+- MEX 2027-04: CA$742 · Air Canada · via nonstop
+- MEX 2027-04: CA$742 · Air Canada · via nonstop
+- PAR 2027-04: CA$745 · Air Canada · via nonstop
+- MEX 2027-06: CA$746 · Air Canada · via nonstop
+- LON 2027-04: CA$773 · Air Transat · via nonstop
+- MEX 2027-05: CA$777 · Aeromexico · via nonstop
+- DUB 2027-04: CA$793 · Air Canada · via nonstop
+- TLS 2027-04: CA$805 · Air Transat · via YUL YUL
+- TLS 2027-06: CA$805 · Air Transat · via YUL YUL
+- LON 2027-04: CA$816 · Air Transat · via nonstop
+- TLS 2027-05: CA$824 · Air Transat · via YUL YUL
+- ROM 2027-04: CA$830 · Air Canada · via YUL YUL
+- LON 2027-06: CA$835 · Air Transat · via nonstop
+- PAR 2027-06: CA$851 · Air Canada · via nonstop
+- ROM 2027-04: CA$851 · Air Canada · via YUL YUL
+- LON 2027-05: CA$854 · Air Transat · via nonstop
+- TLS 2027-04: CA$863 · Air Canada · via YUL MUC
+- PAR 2027-04: CA$889 · Air Canada · via nonstop
+- LIS 2027-05: CA$889 · Air Canada · via nonstop
+- LIS 2027-04: CA$909 · TAP Air Portugal · via nonstop
+- LIS 2027-04: CA$915 · Air Canada · via nonstop
+- PAR 2027-05: CA$916 · Air Canada · via nonstop
+- LIS 2027-06: CA$952 · Air Canada · via nonstop
+- ROM 2027-05: CA$959 · Air Canada · via YUL
+- DUB 2027-06: CA$971 · WestJet · via nonstop
+- AMS 2027-05: CA$978 · Air Canada · via nonstop
+- ROM 2027-06: CA$990 · Air Canada · via YUL
+- AMS 2027-04: CA$1,007 · Air Canada · via nonstop
+- MEX 2027-06: CA$1,016 · Air Canada · via nonstop
+- AMS 2027-06: CA$1,031 · Air Canada · via nonstop
+- LON 2027-06: CA$1,076 · Air Transat · via nonstop
+- AMS 2027-04: CA$1,120 · Air Canada · via nonstop
+- PAR 2027-06: CA$1,128 · Air Canada · via nonstop
+- TLS 2027-06: CA$1,205 · British Airways · via LHR LHR
+- ROM 2027-06: CA$1,289 · Air Canada · via YUL
+- LIS 2027-06: CA$1,314 · TAP Air Portugal · via nonstop
+
