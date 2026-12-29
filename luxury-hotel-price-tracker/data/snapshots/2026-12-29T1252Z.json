@@ -1,0 +1,2244 @@
+{
+ "observed_at": "2026-12-29T12:52:00+00:00",
+ "results": [
+  {
+   "destination": "Toronto, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2920159",
+      "hotel_name": "1 Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 319,
+      "total_price": 405,
+      "total_strikeout_price": 661,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1688828",
+      "hotel_name": "The Hazelton Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 470,
+      "total_price": 593,
+      "total_strikeout_price": 656,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17289",
+      "hotel_name": "Fairmont Royal York",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 207,
+      "total_price": 248,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "5178153",
+      "hotel_name": "Shangri-La Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 429,
+      "total_price": 513,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "108741852",
+      "hotel_name": "Nobu Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 659,
+      "total_price": 789,
+      "total_strikeout_price": 876,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "21270",
+      "hotel_name": "Park Hyatt Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 391,
+      "total_price": 468,
+      "total_strikeout_price": 551,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4027173",
+      "hotel_name": "The Ritz-Carlton, Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 488,
+      "total_price": 584,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "18669075",
+      "hotel_name": "Bisha, a Luxury Collection Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 348,
+      "total_price": 417,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Toronto, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2920159",
+      "hotel_name": "1 Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 285,
+      "total_price": 364,
+      "total_strikeout_price": 620,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "108741852",
+      "hotel_name": "Nobu Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 560,
+      "total_price": 671,
+      "total_strikeout_price": 745,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17289",
+      "hotel_name": "Fairmont Royal York",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 207,
+      "total_price": 248,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "5178153",
+      "hotel_name": "Shangri-La Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 322,
+      "total_price": 386,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1688828",
+      "hotel_name": "The Hazelton Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 436,
+      "total_price": 552,
+      "total_strikeout_price": 575,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "18669075",
+      "hotel_name": "Bisha, a Luxury Collection Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 278,
+      "total_price": 333,
+      "total_strikeout_price": 417,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4027173",
+      "hotel_name": "The Ritz-Carlton, Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 453,
+      "total_price": 543,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "21270",
+      "hotel_name": "Park Hyatt Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 392,
+      "total_price": 470,
+      "total_strikeout_price": 553,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4109199",
+      "hotel_name": "The St. Regis Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 408,
+      "total_price": 488,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Toronto, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2920159",
+      "hotel_name": "1 Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 307,
+      "total_price": 390,
+      "total_strikeout_price": 647,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "108741852",
+      "hotel_name": "Nobu Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 560,
+      "total_price": 671,
+      "total_strikeout_price": 745,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17289",
+      "hotel_name": "Fairmont Royal York",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 213,
+      "total_price": 255,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "5178153",
+      "hotel_name": "Shangri-La Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 334,
+      "total_price": 401,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1688828",
+      "hotel_name": "The Hazelton Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 564,
+      "total_price": 707,
+      "total_strikeout_price": 783,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "18669075",
+      "hotel_name": "Bisha, a Luxury Collection Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 296,
+      "total_price": 354,
+      "total_strikeout_price": 417,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "21270",
+      "hotel_name": "Park Hyatt Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 397,
+      "total_price": 475,
+      "total_strikeout_price": 559,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4027173",
+      "hotel_name": "The Ritz-Carlton, Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 453,
+      "total_price": 543,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4109199",
+      "hotel_name": "The St. Regis Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 408,
+      "total_price": 488,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Toronto, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2920159",
+      "hotel_name": "1 Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 306,
+      "total_price": 389,
+      "total_strikeout_price": 647,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "108741852",
+      "hotel_name": "Nobu Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 560,
+      "total_price": 671,
+      "total_strikeout_price": 745,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17289",
+      "hotel_name": "Fairmont Royal York",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 201,
+      "total_price": 241,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "5178153",
+      "hotel_name": "Shangri-La Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 334,
+      "total_price": 401,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1688828",
+      "hotel_name": "The Hazelton Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 527,
+      "total_price": 662,
+      "total_strikeout_price": 732,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "18669075",
+      "hotel_name": "Bisha, a Luxury Collection Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 296,
+      "total_price": 354,
+      "total_strikeout_price": 417,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4027173",
+      "hotel_name": "The Ritz-Carlton, Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 453,
+      "total_price": 543,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "21270",
+      "hotel_name": "Park Hyatt Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 397,
+      "total_price": 475,
+      "total_strikeout_price": 559,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4109199",
+      "hotel_name": "The St. Regis Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 408,
+      "total_price": 488,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Toronto, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2920159",
+      "hotel_name": "1 Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 312,
+      "total_price": 397,
+      "total_strikeout_price": 647,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "108741852",
+      "hotel_name": "Nobu Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 658,
+      "total_price": 788,
+      "total_strikeout_price": 885,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17289",
+      "hotel_name": "Fairmont Royal York",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 272,
+      "total_price": 326,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "5178153",
+      "hotel_name": "Shangri-La Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 334,
+      "total_price": 401,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1688828",
+      "hotel_name": "The Hazelton Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 516,
+      "total_price": 649,
+      "total_strikeout_price": 718,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "14358",
+      "hotel_name": "Four Seasons Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 624,
+      "total_price": 747,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "21270",
+      "hotel_name": "Park Hyatt Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 397,
+      "total_price": 475,
+      "total_strikeout_price": 559,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "4027173",
+      "hotel_name": "The Ritz-Carlton, Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 453,
+      "total_price": 543,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Toronto, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2920159",
+      "hotel_name": "1 Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 308,
+      "total_price": 391,
+      "total_strikeout_price": 661,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "108741852",
+      "hotel_name": "Nobu Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 554,
+      "total_price": 664,
+      "total_strikeout_price": 745,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17289",
+      "hotel_name": "Fairmont Royal York",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 213,
+      "total_price": 255,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "5178153",
+      "hotel_name": "Shangri-La Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 392,
+      "total_price": 470,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1688828",
+      "hotel_name": "The Hazelton Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 478,
+      "total_price": 603,
+      "total_strikeout_price": 666,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "14358",
+      "hotel_name": "Four Seasons Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 624,
+      "total_price": 747,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "21270",
+      "hotel_name": "Park Hyatt Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 397,
+      "total_price": 475,
+      "total_strikeout_price": 559,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "18669075",
+      "hotel_name": "Bisha, a Luxury Collection Hotel Toronto",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 296,
+      "total_price": 354,
+      "total_strikeout_price": 417,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Ottawa, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "3283",
+      "hotel_name": "Fairmont Chateau Laurier",
+      "star_rating": "5.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 181,
+      "total_price": 217,
+      "total_strikeout_price": 241,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Ottawa, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "3283",
+      "hotel_name": "Fairmont Chateau Laurier",
+      "star_rating": "5.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 169,
+      "total_price": 202,
+      "total_strikeout_price": 225,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Ottawa, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "3283",
+      "hotel_name": "Fairmont Chateau Laurier",
+      "star_rating": "5.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 169,
+      "total_price": 202,
+      "total_strikeout_price": 225,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Ottawa, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "3283",
+      "hotel_name": "Fairmont Chateau Laurier",
+      "star_rating": "5.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 181,
+      "total_price": 217,
+      "total_strikeout_price": 241,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Ottawa, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "3283",
+      "hotel_name": "Fairmont Chateau Laurier",
+      "star_rating": "5.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 238,
+      "total_price": 285,
+      "total_strikeout_price": 316,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Ottawa, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "3283",
+      "hotel_name": "Fairmont Chateau Laurier",
+      "star_rating": "5.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 225,
+      "total_price": 270,
+      "total_strikeout_price": 300,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Niagara-on-the-Lake, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "444572",
+      "hotel_name": "White Oaks Resort & Spa",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 167,
+      "total_price": 208,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Niagara-on-the-Lake, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "444572",
+      "hotel_name": "White Oaks Resort & Spa",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 167,
+      "total_price": 208,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Niagara-on-the-Lake, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "444572",
+      "hotel_name": "White Oaks Resort & Spa",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 167,
+      "total_price": 208,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Niagara-on-the-Lake, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "444572",
+      "hotel_name": "White Oaks Resort & Spa",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 167,
+      "total_price": 208,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Niagara-on-the-Lake, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "444572",
+      "hotel_name": "White Oaks Resort & Spa",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 167,
+      "total_price": 208,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Niagara-on-the-Lake, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "444572",
+      "hotel_name": "White Oaks Resort & Spa",
+      "star_rating": "5.0",
+      "guest_rating": "9.6",
+      "avg_nightly_rate_with_fees": 167,
+      "total_price": 208,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Muskoka, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2340161",
+      "hotel_name": "JW Marriott The Rosseau Muskoka Resort & Spa",
+      "star_rating": "4.5",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 438,
+      "total_price": 536,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "699045",
+      "hotel_name": "Sherwood Inn",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 107,
+      "total_price": 143,
+      "total_strikeout_price": 157,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "37486278",
+      "hotel_name": "Touchstone Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 238,
+      "total_price": 290,
+      "total_strikeout_price": 322,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Muskoka, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2340161",
+      "hotel_name": "JW Marriott The Rosseau Muskoka Resort & Spa",
+      "star_rating": "4.5",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 290,
+      "total_price": 369,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "699045",
+      "hotel_name": "Sherwood Inn",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 67,
+      "total_price": 99,
+      "total_strikeout_price": 107,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "37486278",
+      "hotel_name": "Touchstone Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 238,
+      "total_price": 290,
+      "total_strikeout_price": 322,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Muskoka, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2340161",
+      "hotel_name": "JW Marriott The Rosseau Muskoka Resort & Spa",
+      "star_rating": "4.5",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 290,
+      "total_price": 369,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "37486278",
+      "hotel_name": "Touchstone Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 238,
+      "total_price": 290,
+      "total_strikeout_price": 322,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Muskoka, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2340161",
+      "hotel_name": "JW Marriott The Rosseau Muskoka Resort & Spa",
+      "star_rating": "4.5",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 278,
+      "total_price": 355,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "699045",
+      "hotel_name": "Sherwood Inn",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 67,
+      "total_price": 99,
+      "total_strikeout_price": 107,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "37486278",
+      "hotel_name": "Touchstone Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 307,
+      "total_price": 374,
+      "total_strikeout_price": 416,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Muskoka, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2340161",
+      "hotel_name": "JW Marriott The Rosseau Muskoka Resort & Spa",
+      "star_rating": "4.5",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 278,
+      "total_price": 355,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "699045",
+      "hotel_name": "Sherwood Inn",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 67,
+      "total_price": 99,
+      "total_strikeout_price": 107,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "37486278",
+      "hotel_name": "Touchstone Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 238,
+      "total_price": 290,
+      "total_strikeout_price": 322,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Muskoka, Ontario, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "2340161",
+      "hotel_name": "JW Marriott The Rosseau Muskoka Resort & Spa",
+      "star_rating": "4.5",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 278,
+      "total_price": 355,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "699045",
+      "hotel_name": "Sherwood Inn",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 67,
+      "total_price": 99,
+      "total_strikeout_price": 107,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "37486278",
+      "hotel_name": "Touchstone Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.6",
+      "avg_nightly_rate_with_fees": 219,
+      "total_price": 267,
+      "total_strikeout_price": 322,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Montreal, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "33347287",
+      "hotel_name": "Four Seasons Hotel Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 526,
+      "total_price": 626,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "23002973",
+      "hotel_name": "Hotel Birks Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 267,
+      "total_price": 317,
+      "total_strikeout_price": 352,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "9483",
+      "hotel_name": "Fairmont The Queen Elizabeth",
+      "star_rating": "5.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 236,
+      "total_price": 281,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17872535",
+      "hotel_name": "Le Mount Stephen",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 292,
+      "total_price": 347,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "885513",
+      "hotel_name": "Sofitel Montreal Golden Mile",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 256,
+      "total_price": 319,
+      "total_strikeout_price": 373,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "904664",
+      "hotel_name": "Hotel Nelligan",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 387,
+      "total_price": 467,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "8767",
+      "hotel_name": "The Ritz-Carlton, Montréal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 770,
+      "total_price": 916,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Montreal, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "33347287",
+      "hotel_name": "Four Seasons Hotel Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 526,
+      "total_price": 626,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "23002973",
+      "hotel_name": "Hotel Birks Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 270,
+      "total_price": 321,
+      "total_strikeout_price": 357,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "9483",
+      "hotel_name": "Fairmont The Queen Elizabeth",
+      "star_rating": "5.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 229,
+      "total_price": 273,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17872535",
+      "hotel_name": "Le Mount Stephen",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 261,
+      "total_price": 311,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "885513",
+      "hotel_name": "Sofitel Montreal Golden Mile",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 254,
+      "total_price": 317,
+      "total_strikeout_price": 370,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "904664",
+      "hotel_name": "Hotel Nelligan",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 332,
+      "total_price": 400,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "8767",
+      "hotel_name": "The Ritz-Carlton, Montréal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 629,
+      "total_price": 748,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Montreal, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "33347287",
+      "hotel_name": "Four Seasons Hotel Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 526,
+      "total_price": 626,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "23002973",
+      "hotel_name": "Hotel Birks Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 254,
+      "total_price": 302,
+      "total_strikeout_price": 336,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17872535",
+      "hotel_name": "Le Mount Stephen",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 268,
+      "total_price": 319,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "9483",
+      "hotel_name": "Fairmont The Queen Elizabeth",
+      "star_rating": "5.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 236,
+      "total_price": 281,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "885513",
+      "hotel_name": "Sofitel Montreal Golden Mile",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 254,
+      "total_price": 317,
+      "total_strikeout_price": 370,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "8767",
+      "hotel_name": "The Ritz-Carlton, Montréal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 523,
+      "total_price": 622,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "904664",
+      "hotel_name": "Hotel Nelligan",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 332,
+      "total_price": 400,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Montreal, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "33347287",
+      "hotel_name": "Four Seasons Hotel Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 512,
+      "total_price": 610,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "23002973",
+      "hotel_name": "Hotel Birks Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 222,
+      "total_price": 264,
+      "total_strikeout_price": 319,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "9483",
+      "hotel_name": "Fairmont The Queen Elizabeth",
+      "star_rating": "5.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 236,
+      "total_price": 281,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17872535",
+      "hotel_name": "Le Mount Stephen",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 282,
+      "total_price": 336,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "8767",
+      "hotel_name": "The Ritz-Carlton, Montréal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 574,
+      "total_price": 683,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "885513",
+      "hotel_name": "Sofitel Montreal Golden Mile",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 254,
+      "total_price": 317,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "904664",
+      "hotel_name": "Hotel Nelligan",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 332,
+      "total_price": 400,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Montreal, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "33347287",
+      "hotel_name": "Four Seasons Hotel Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 498,
+      "total_price": 593,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "23002973",
+      "hotel_name": "Hotel Birks Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 254,
+      "total_price": 302,
+      "total_strikeout_price": 336,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17872535",
+      "hotel_name": "Le Mount Stephen",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 264,
+      "total_price": 314,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "9483",
+      "hotel_name": "Fairmont The Queen Elizabeth",
+      "star_rating": "5.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 264,
+      "total_price": 314,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "8767",
+      "hotel_name": "The Ritz-Carlton, Montréal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 523,
+      "total_price": 622,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "885513",
+      "hotel_name": "Sofitel Montreal Golden Mile",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 254,
+      "total_price": 317,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "904664",
+      "hotel_name": "Hotel Nelligan",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 387,
+      "total_price": 467,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Montreal, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "33347287",
+      "hotel_name": "Four Seasons Hotel Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 498,
+      "total_price": 593,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "23002973",
+      "hotel_name": "Hotel Birks Montreal",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 248,
+      "total_price": 295,
+      "total_strikeout_price": 328,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "17872535",
+      "hotel_name": "Le Mount Stephen",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 271,
+      "total_price": 323,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "9483",
+      "hotel_name": "Fairmont The Queen Elizabeth",
+      "star_rating": "5.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 250,
+      "total_price": 298,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "8767",
+      "hotel_name": "The Ritz-Carlton, Montréal",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 551,
+      "total_price": 656,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "904664",
+      "hotel_name": "Hotel Nelligan",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 332,
+      "total_price": 400,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "885513",
+      "hotel_name": "Sofitel Montreal Golden Mile",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 254,
+      "total_price": 317,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Quebec City, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "12522",
+      "hotel_name": "Fairmont Le Chateau Frontenac",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 1184,
+      "total_price": 1441,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Quebec City, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "12522",
+      "hotel_name": "Fairmont Le Chateau Frontenac",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 271,
+      "total_price": 355,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Quebec City, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "12522",
+      "hotel_name": "Fairmont Le Chateau Frontenac",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 410,
+      "total_price": 520,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Quebec City, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "12522",
+      "hotel_name": "Fairmont Le Chateau Frontenac",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 271,
+      "total_price": 355,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Quebec City, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "12522",
+      "hotel_name": "Fairmont Le Chateau Frontenac",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 271,
+      "total_price": 355,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Quebec City, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "12522",
+      "hotel_name": "Fairmont Le Chateau Frontenac",
+      "star_rating": "5.0",
+      "guest_rating": "9.4",
+      "avg_nightly_rate_with_fees": 592,
+      "total_price": 736,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Mont-Tremblant, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "549008",
+      "hotel_name": "Le Westin Tremblant",
+      "star_rating": "4.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 738,
+      "total_price": 878,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "173348",
+      "hotel_name": "Esterel Resort",
+      "star_rating": "4.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 278,
+      "total_price": 331,
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Mont-Tremblant, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "64708",
+      "hotel_name": "Fairmont Tremblant",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 526,
+      "total_price": 626,
+      "total_strikeout_price": 696,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1635310",
+      "hotel_name": "Hôtel Quintessence",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 525,
+      "total_price": 625,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "549008",
+      "hotel_name": "Le Westin Tremblant",
+      "star_rating": "4.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 355,
+      "total_price": 422,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "907676",
+      "hotel_name": "Homewood Suites by Hilton Mont-Tremblant Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 290,
+      "total_price": 345,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "173348",
+      "hotel_name": "Esterel Resort",
+      "star_rating": "4.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 229,
+      "total_price": 273,
+      "checkin_date": "2027-01-08",
+      "checkout_date": "2027-01-09",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Mont-Tremblant, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "64708",
+      "hotel_name": "Fairmont Tremblant",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 664,
+      "total_price": 790,
+      "total_strikeout_price": 878,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "907676",
+      "hotel_name": "Homewood Suites by Hilton Mont-Tremblant Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 564,
+      "total_price": 671,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "549008",
+      "hotel_name": "Le Westin Tremblant",
+      "star_rating": "4.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 556,
+      "total_price": 662,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "173348",
+      "hotel_name": "Esterel Resort",
+      "star_rating": "4.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 250,
+      "total_price": 298,
+      "total_strikeout_price": 331,
+      "checkin_date": "2027-01-15",
+      "checkout_date": "2027-01-16",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Mont-Tremblant, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "64708",
+      "hotel_name": "Fairmont Tremblant",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 627,
+      "total_price": 746,
+      "total_strikeout_price": 828,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "1635310",
+      "hotel_name": "Hôtel Quintessence",
+      "star_rating": "5.0",
+      "guest_rating": "9.8",
+      "avg_nightly_rate_with_fees": 608,
+      "total_price": 724,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "549008",
+      "hotel_name": "Le Westin Tremblant",
+      "star_rating": "4.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 429,
+      "total_price": 510,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "907676",
+      "hotel_name": "Homewood Suites by Hilton Mont-Tremblant Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 296,
+      "total_price": 352,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "173348",
+      "hotel_name": "Esterel Resort",
+      "star_rating": "4.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 250,
+      "total_price": 298,
+      "total_strikeout_price": 331,
+      "checkin_date": "2027-01-22",
+      "checkout_date": "2027-01-23",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Mont-Tremblant, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "64708",
+      "hotel_name": "Fairmont Tremblant",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 570,
+      "total_price": 678,
+      "total_strikeout_price": 754,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "549008",
+      "hotel_name": "Le Westin Tremblant",
+      "star_rating": "4.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 473,
+      "total_price": 563,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "907676",
+      "hotel_name": "Homewood Suites by Hilton Mont-Tremblant Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 429,
+      "total_price": 510,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "173348",
+      "hotel_name": "Esterel Resort",
+      "star_rating": "4.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 235,
+      "total_price": 280,
+      "total_strikeout_price": 331,
+      "checkin_date": "2027-01-29",
+      "checkout_date": "2027-01-30",
+      "currency": "USD"
+     }
+    ]
+   }
+  },
+  {
+   "destination": "Mont-Tremblant, Quebec, Canada",
+   "response": {
+    "occupants": [
+     {
+      "adults": 2
+     }
+    ],
+    "data": [
+     {
+      "hotel_id": "64708",
+      "hotel_name": "Fairmont Tremblant",
+      "star_rating": "5.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 601,
+      "total_price": 716,
+      "total_strikeout_price": 795,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "549008",
+      "hotel_name": "Le Westin Tremblant",
+      "star_rating": "4.0",
+      "guest_rating": "9.2",
+      "avg_nightly_rate_with_fees": 361,
+      "total_price": 429,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "907676",
+      "hotel_name": "Homewood Suites by Hilton Mont-Tremblant Resort",
+      "star_rating": "4.0",
+      "guest_rating": "8.8",
+      "avg_nightly_rate_with_fees": 339,
+      "total_price": 403,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     },
+     {
+      "hotel_id": "173348",
+      "hotel_name": "Esterel Resort",
+      "star_rating": "4.0",
+      "guest_rating": "9.0",
+      "avg_nightly_rate_with_fees": 235,
+      "total_price": 280,
+      "total_strikeout_price": 331,
+      "checkin_date": "2027-02-05",
+      "checkout_date": "2027-02-06",
+      "currency": "USD"
+     }
+    ]
+   }
+  }
+ ]
+}
